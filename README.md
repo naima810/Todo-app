@@ -54,7 +54,7 @@ todo-app/
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/<your-username>/todo-app.git
+git clone https://github.com/<naima810>/Todo-app.git
 cd todo-app
 ```
 
