@@ -1,0 +1,93 @@
+.App {
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.note-form{
+  text-align: center;
+}
+.note-input{
+  width: 70vw;
+  height: 40px;
+  border-radius: 5px;
+  border: 2px solid #000;
+  padding: 0px 5px;
+  font-size: 16px;
+}
+.submit-btn{
+  height: 40px;
+  border-radius: 5px;
+  border: 2px solid #000;
+  background-color: #4CAF50;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.todo-div{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center  ;
+  margin-top: 20px;
+}
+.todo{
+  width: 70vw;
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  padding: 10px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.todo-content{
+  text-align: left;
+  width: 60%;
+}
+
+.todo-btns{
+  display: flex;
+  justify-content: end;
+  gap: 10px;
+  width: 30%;
+}
+
+.delete-btn{
+  background-color: rgb(132, 27, 27);
+  color: white;
+}
+
+.edit-btn{
+  background-color: rgb(27, 99, 132);
+  color: white;
+}
+.delete-btn, .edit-btn{
+  border: none;
+  border-radius: 5px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+.edit-mode{
+  display: flex;
+  margin: 0 20px;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+.edit-input{
+  width: 60%;
+  height: 30px;
+  border-radius: 5px;
+  border: 1px solid #000;
+  padding: 0px 5px;
+  font-size: 16px;
+  align-self: flex-start;
+}
+
+.edit-btns{
+  display: flex;
+  gap: 10px;
+}
